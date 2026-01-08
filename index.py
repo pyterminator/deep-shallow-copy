@@ -1,6 +1,6 @@
 import copy
 
-# Bir list yaz;r;q
+# Bir list yazırıq
 my_list = [1, 2, ["A", "B"]]
 
 # Burda copy prosesi getmir, sadəcə assign edir və my_listin dəyərini a-ya referans veririk.
