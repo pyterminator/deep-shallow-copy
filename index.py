@@ -8,6 +8,7 @@ my_list = [1, 2, ["A", "B"]]
 a = my_list 
 
 # Bu isə shallow copy-dir. Başqa cür yazılışı da var -> shc = copy.copy(my_list)
+# Shallow copy-nin bir digər yazılışı -> sch = list(my_list)
 shc = my_list[:]
 
 # Shallow copy prosesində immutable dəyərlər yenidən yaranır, mutable dəyərlər isə əvvəlki listdən referans götürülür.
